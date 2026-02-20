@@ -16,7 +16,13 @@ export default defineConfig({
   vite: {
     plugins: [tailwindcss()],
     server: {
-      allowedHosts: ["48d68325-1576-4047-9a22-22f57513df85-00-uxttg5u10p39.spock.replit.dev"],
+      allowedHosts: [
+        "48d68325-1576-4047-9a22-22f57513df85-00-uxttg5u10p39.spock.replit.dev",
+        "0.0.0.0"
+      ],
+      hmr: {
+        clientPort: 443,
+      },
     },
   },
 });
